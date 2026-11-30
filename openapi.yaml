@@ -29,7 +29,10 @@ paths:
           schema:
             type: string
           required: true
-          description: The make (manufacturer) of the car (e.g., Toyota, Honda, Ford)
+          description: >-
+            The make (manufacturer) of the car (e.g., Toyota, Honda, Ford).
+            Common nicknames such as Chevy, VW, Caddy and Land Rover/LR are
+            accepted
           example: Toyota
         - name: year
           in: query
