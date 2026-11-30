@@ -49,7 +49,7 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/carmodels?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [make] (required) - The make (manufacturer) of the car (e.g., Toyota, Honda, Ford)
+/// * [make] (required) - The make (manufacturer) of the car (e.g., Toyota, Honda, Ford). Common nicknames such as Chevy, VW, Caddy and Land Rover/LR are accepted
 /// * [year] - Filter by year (1984-present) [min: 1984, max: 2030]
 /// * [model] - Narrow to a model name (e.g., Camry)
 /// * [trim] - Narrow to a trim level (e.g., Hybrid)
