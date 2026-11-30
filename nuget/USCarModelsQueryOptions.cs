@@ -11,7 +11,7 @@ namespace APIVerve.API.USCarModels
     public class USCarModelsQueryOptions
     {
         /// <summary>
-        /// The make (manufacturer) of the car (e.g., Toyota, Honda, Ford)
+        /// The make (manufacturer) of the car (e.g., Toyota, Honda, Ford). Common nicknames such as Chevy, VW, Caddy and Land Rover/LR are accepted
         /// </summary>
         [JsonProperty("make")]
         public string Make { get; set; }
